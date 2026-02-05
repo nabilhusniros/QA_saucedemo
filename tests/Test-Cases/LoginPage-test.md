@@ -1,4 +1,4 @@
-# Homepage Test Cases
+# Login Page Test Cases
 
 **Feature**: Login Page  
 **Base URL**: https://www.saucedemo.com/ 
