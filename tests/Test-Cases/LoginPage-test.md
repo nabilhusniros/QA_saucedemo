@@ -90,8 +90,5 @@
 
 ---
 
-- Test timeout is set to 300000ms (5 minutes)
-- CF-001 (Modal Popup test) is commented out as it's verified in beforeEach
-- All tests depend on modal popup being dismissed first
 - Tests use helper functions from `/helpers/` folder for reusability and maintenance
 - Helper functions are imported from `../../helpers/LoginPage` in the spec files
