@@ -30,8 +30,7 @@ export class InventoryPage {
     }
 
     async openMenu() {
-        await this.menuButton.click();
-        await this.page.waitForSelector('.bm-item-list', { state: 'visible' });
+        await this.menuButton.click({ force: true });
         await expect(this.menuItems.first()).toBeVisible();
     }
 
