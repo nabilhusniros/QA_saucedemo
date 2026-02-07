@@ -14,7 +14,6 @@ test.describe('Inventory Page Tests', () => {
     test('ID-004 | Inventory Page | Hamburger Button Display Menu Items',
         async ({ page }) => {
             const inventoryPage = new InventoryPage(page);
-            await inventoryPage.menuButton.click();
             await inventoryPage.assertInventoryLoaded();
             await inventoryPage.openMenu();
             await inventoryPage.assertMenuItems();
@@ -30,5 +29,4 @@ test.describe('Inventory Page Tests', () => {
             await inventoryPage.addItemToCartByName('Sauce Labs Onesie');
             await inventoryPage.addItemToCartByName('Test.allTheThings() T-Shirt (Red)');
         });
-
 });
