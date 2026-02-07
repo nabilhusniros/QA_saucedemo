@@ -10,7 +10,6 @@ export class LoginPage {
         this.loginButton = page.locator('#login-button');
         this.errorMessage = page.locator('[data-test="error"]');
 
-
         // Constants
         this.pageTitle = 'Swag Labs';
     }

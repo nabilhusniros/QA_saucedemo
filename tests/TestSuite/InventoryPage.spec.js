@@ -22,11 +22,20 @@ test.describe('Inventory Page Tests', () => {
     test('ID-005 | Inventory Page | Add Item to Cart from Inventory Page',
         async ({ page }) => {
             const inventoryPage = new InventoryPage(page);
-            await inventoryPage.addItemToCartByName('Sauce Labs Backpack');
-            await inventoryPage.addItemToCartByName('Sauce Labs Bike Light');
-            await inventoryPage.addItemToCartByName('Sauce Labs Bolt T-Shirt');
-            await inventoryPage.addItemToCartByName('Sauce Labs Fleece Jacket');
-            await inventoryPage.addItemToCartByName('Sauce Labs Onesie');
-            await inventoryPage.addItemToCartByName('Test.allTheThings() T-Shirt (Red)');
+            await inventoryPage.addMultipleItemsToCart([
+                'Sauce Labs Backpack',
+                'Sauce Labs Bike Light',
+                'Sauce Labs Bolt T-Shirt',
+                'Sauce Labs Fleece Jacket',
+                'Sauce Labs Onesie',
+                'Test.allTheThings() T-Shirt (Red)'
+            ]);
+            await inventoryPage.verifyCartItemCount(6);
+        });
+
+    test('ID-006 | Inventory Page | Sort Dropdown Options Text',
+        async ({ page }) => {
+            const inventoryPage = new InventoryPage(page);
+            await inventoryPage.assertSortOptions();
         });
 });
