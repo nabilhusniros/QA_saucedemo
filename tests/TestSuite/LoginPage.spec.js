@@ -19,6 +19,7 @@ test.describe('Login Page Tests', () => {
         const loginPage = new LoginPage(page);
         await loginPage.login('standard_user', 'secret_sauce');
         const inventoryPage = new InventoryPage(page);
+        await inventoryPage.assertPageTitle();
         await inventoryPage.assertInventoryLoaded();
     });
 
